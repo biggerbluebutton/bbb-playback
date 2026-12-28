@@ -7,13 +7,16 @@ import {
   getLocale,
   getMessages,
 } from 'locales';
+import { initAccent } from 'utils/accent';
 import { ROUTER } from 'utils/constants';
 import { getStyle } from 'utils/params';
 import { initTheme } from 'utils/theme';
 import './index.scss';
 
 // Applied before the first render so the page never flashes the wrong theme
+// or color
 initTheme();
+initAccent();
 
 const locale = getLocale();
 const style = getStyle();

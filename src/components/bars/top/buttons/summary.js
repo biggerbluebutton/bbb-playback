@@ -259,7 +259,7 @@ const TopToast = ({
           justify-content: center;
           width: 44px; height: 44px;
           border-radius: 14px;
-          color: #fff;
+          color: var(--accent-contrast-color, #fff);
           background: var(--accent-gradient, linear-gradient(90deg, #DE31AD, #F63CC2));
           box-shadow: 0 8px 18px -8px var(--accent-glow, rgba(252,37,198,.35));
           flex: 0 0 auto;
@@ -295,7 +295,7 @@ const TopToast = ({
           font: inherit;
           font-weight: 700;
           font-size: 14px;
-          color: #fff;
+          color: var(--accent-contrast-color, #fff);
           background: var(--accent-gradient, linear-gradient(90deg, #DE31AD, #F63CC2));
           box-shadow: 0 8px 20px -8px var(--accent-glow, rgba(252,37,198,.35));
           cursor: pointer;

@@ -15,7 +15,7 @@
   .item {
     align-items: center;
     background-color: var(--accent-soft);
-    border: 1px solid rgba(252, 37, 198, .22);
+    border: 1px solid rgba(var(--accent-rgb), .22);
     border-radius: .8rem;
     box-sizing: border-box;
     display: flex;
@@ -33,7 +33,7 @@
     background: var(--accent-gradient);
     border-radius: 50%;
     box-shadow: 0 4px 10px -4px var(--accent-glow);
-    color: var(--white);
+    color: var(--accent-contrast-color);
     display: flex;
     font-size: 1rem;
     height: 2.1rem;
@@ -64,10 +64,10 @@
   // Check or cross in the tile's corner
   .item-state {
     align-items: center;
-    background: var(--accent-color);
+    background: rgb(var(--accent-fill-rgb));
     border: 2px solid var(--modal-background-color);
     border-radius: 50%;
-    color: var(--white);
+    color: var(--accent-contrast-color);
     display: flex;
     font-size: .55rem;
     height: 1.05rem;
@@ -101,6 +101,7 @@
 
     .item-state {
       background: var(--muted-content-color);
+      color: var(--white);
       opacity: .7;
     }
   }

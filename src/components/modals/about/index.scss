@@ -22,16 +22,16 @@
     z-index: 1;
 
     .button {
-      background-color: rgba(255, 255, 255, .16);
+      background-color: rgba(var(--accent-overlay-rgb), .16);
       border-radius: 50%;
-      color: var(--white);
+      color: var(--accent-contrast-color);
 
       &:hover {
-        background-color: rgba(255, 255, 255, .28);
+        background-color: rgba(var(--accent-overlay-rgb), .28);
       }
 
       &:focus-visible {
-        box-shadow: 0 0 0 2px var(--white);
+        box-shadow: 0 0 0 2px var(--accent-contrast-color);
       }
     }
   }
@@ -64,7 +64,7 @@
   align-items: center;
   background: var(--accent-color);
   background: var(--accent-gradient);
-  color: var(--white);
+  color: var(--accent-contrast-color);
   flex-direction: column;
   flex-shrink: 0;
   gap: .65rem;
@@ -88,7 +88,7 @@
     justify-content: center;
 
     .item {
-      background-color: rgba(255, 255, 255, .2);
+      background-color: rgba(var(--accent-overlay-rgb), .2);
       border-radius: 999px;
       font-size: .78rem;
       font-weight: var(--font-weight-semi-bold);

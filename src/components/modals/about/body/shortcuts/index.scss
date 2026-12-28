@@ -73,7 +73,7 @@
 
   .key {
     background-color: var(--secondary-background-color);
-    border: 1px solid rgba(252, 37, 198, .35);
+    border: 1px solid rgba(var(--accent-rgb), .35);
     border-bottom-width: 2px;
     border-radius: .4rem;
     box-sizing: border-box;
