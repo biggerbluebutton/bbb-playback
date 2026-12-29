@@ -86,7 +86,7 @@
     .application-icon:not(.inactive) {
       background: var(--accent-gradient);
       box-shadow: 0 6px 16px -8px var(--accent-glow);
-      color: var(--white);
+      color: var(--accent-contrast-color);
     }
 
     // Muted rather than faded, so the names keep enough contrast

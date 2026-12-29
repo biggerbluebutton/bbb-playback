@@ -37,7 +37,7 @@ $dots-wrapper-width: 100px;
   div {
     animation: dots 1.4s infinite ease-in-out both;
     background: var(--loader-dot-color);
-    background: var(--accent-gradient);
+    background: var(--accent-line-background);
     border-radius: 100%;
     display: inline-block;
     height: $dot-size;

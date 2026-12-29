@@ -77,7 +77,7 @@
   &.screenshare {
     align-items: center;
     background: var(--accent-gradient);
-    color: var(--white);
+    color: var(--accent-contrast-color);
     display: flex;
     font-size: 1.1rem;
     justify-content: center;
@@ -154,7 +154,7 @@
   &.done {
     background: var(--accent-gradient);
     border-radius: 50%;
-    color: var(--white);
+    color: var(--accent-contrast-color);
     font-size: .7rem;
   }
 }

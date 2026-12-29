@@ -44,7 +44,7 @@
   border: none;
   border-radius: .6rem;
   box-shadow: 0 8px 18px -10px var(--accent-glow);
-  color: var(--white);
+  color: var(--accent-contrast-color);
   cursor: pointer;
   display: flex;
   font-family: inherit;
@@ -65,7 +65,7 @@
   }
 
   kbd {
-    background-color: rgba(255, 255, 255, .22);
+    background-color: rgba(var(--accent-overlay-rgb), .22);
     border-radius: .3rem;
     font-family: inherit;
     font-size: .7rem;
@@ -115,7 +115,7 @@
 
   &:hover {
     background: var(--accent-gradient);
-    color: var(--white);
+    color: var(--accent-contrast-color);
   }
 }
 

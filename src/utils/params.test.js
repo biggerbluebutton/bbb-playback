@@ -1,12 +1,49 @@
 import {
+  getColor,
   getShare,
   parseRecordId,
   parseTimeToSeconds,
 } from './params';
 
-it('gives out links unless share is 0', () => {
-  const open = (search) => window.history.replaceState({}, '', `/${search}`);
+const open = (search) => window.history.replaceState({}, '', `/${search}`);
 
+it('gets the accent color', () => {
+  const blue = [30, 136, 229];
+
+  open('?color=1e88e5');
+  expect(getColor()).toEqual(blue);
+
+  open('?color=1E88E5');
+  expect(getColor()).toEqual(blue);
+
+  open('?color=%231e88e5');
+  expect(getColor()).toEqual(blue);
+
+  open('?t=1m30s&color=18e');
+  expect(getColor()).toEqual([17, 136, 238]);
+
+  open('?color=000');
+  expect(getColor()).toEqual([0, 0, 0]);
+
+  // Anything else keeps the pink. A bare "#" starts the URL's fragment
+  [
+    '',
+    '?color',
+    '?color=#1e88e5',
+    '?color=blue',
+    '?color=1e88e',
+    '?color=1e88e5ff',
+    '?color=1e88e5;}',
+    '?color=rgb(30,136,229)',
+  ].forEach(search => {
+    open(search);
+    expect(getColor()).toEqual(null);
+  });
+
+  open('');
+});
+
+it('gives out links unless share is 0', () => {
   open('');
   expect(getShare()).toEqual(true);
 

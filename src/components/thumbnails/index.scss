@@ -75,7 +75,7 @@ $thumbnail-radius: .6rem;
       aspect-ratio: 16 / 10;
       background: var(--accent-gradient);
       box-shadow: 0 6px 14px -6px var(--accent-glow);
-      color: var(--white);
+      color: var(--accent-contrast-color);
       display: flex;
       font-size: 1.75rem;
       justify-content: center;
@@ -108,7 +108,7 @@ $thumbnail-radius: .6rem;
   right: $padding-small;
 
   span {
-    background: var(--accent-gradient);
+    background: var(--accent-line-background);
     display: block;
     height: 100%;
     transform: scaleX(0);

@@ -98,6 +98,12 @@ When no URL is provided, the dev server starts normally without any proxy.
     current time" is hidden and the bookmarks download has no links. Without
     it, or with any other value, both are offered
 
+- color:
+  - `color=<hex>`: accent color instead of the pink, as three or six
+    hexadecimal digits without the "#" (e.g., 1e88e5). Text on it is white or
+    dark, and text and lines in it are made darker or brighter where they would
+    not read. Any other value is ignored
+
 - locale:
   - `locale=locale-CODE` (e.g., pt-BR)
 

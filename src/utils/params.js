@@ -2,6 +2,20 @@ import { styles } from 'config';
 import { ROUTER } from './constants';
 import logger from './logger';
 
+// `color=<hex>` is the accent color, instead of the pink: three or six digits,
+// with or without the "#" (%23 in a URL). Its red, green and blue
+const getColor = () => {
+  const param = getSearchParam('color');
+  if (!param) return null;
+
+  const match = param.trim().match(/^#?([0-9a-f]{3}|[0-9a-f]{6})$/i);
+  if (!match) return null;
+
+  const digits = match[1].length === 3 ? match[1].replace(/./g, '$&$&') : match[1];
+
+  return digits.match(/../g).map(channel => parseInt(channel, 16));
+};
+
 const getFrequency = () => {
   const param = getSearchParam('f');
 
@@ -128,6 +142,7 @@ const parseTimeToSeconds = time => {
 };
 
 export {
+  getColor,
   getFrequency,
   getLayout,
   getMediaPath,

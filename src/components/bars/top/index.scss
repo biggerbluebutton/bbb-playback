@@ -1,12 +1,12 @@
 @import 'src/styles/sizes';
 
 :root {
-  --top-bar-active-background-color: rgba(255, 255, 255, .18);
-  --top-bar-background: var(--accent-gradient);
+  --top-bar-active-background-color: rgba(var(--accent-overlay-rgb), .18);
+  --top-bar-background: var(--accent-bar-background);
   --top-bar-background-color: var(--accent-color);
-  --top-bar-color: rgb(255, 255, 255);
-  --top-bar-muted-color: rgba(255, 255, 255, .85);
-  --top-bar-chip-background-color: rgba(60, 0, 50, .22);
+  --top-bar-color: var(--accent-contrast-color);
+  --top-bar-muted-color: rgba(var(--accent-contrast-rgb), .85);
+  --top-bar-chip-background-color: rgba(var(--accent-chip-rgb), .22);
 }
 
 .top-bar {
@@ -143,7 +143,7 @@
 
   .playback-status {
     align-items: center;
-    background-color: rgba(60, 0, 50, .24);
+    background-color: rgba(var(--accent-chip-rgb), .24);
     border-radius: 999px;
     display: flex;
     font-size: .8rem;
@@ -208,9 +208,9 @@
   background-color: var(--white);
   border: none;
   border-radius: 999px;
-  box-shadow: 0 4px 12px -4px rgba(60, 0, 50, .45);
+  box-shadow: 0 4px 12px -4px rgba(var(--accent-shade-rgb), .45);
   // Brand pink dark enough to read on white, in both themes
-  color: rgb(194, 19, 145);
+  color: var(--accent-on-white-color);
   cursor: pointer;
   display: inline-flex;
   flex-shrink: 0;
@@ -230,8 +230,8 @@
   white-space: nowrap;
 
   &:hover {
-    background-color: rgb(255, 240, 251);
-    box-shadow: 0 6px 16px -4px rgba(60, 0, 50, .5);
+    background-color: var(--accent-tint-color);
+    box-shadow: 0 6px 16px -4px rgba(var(--accent-shade-rgb), .5);
   }
 
   &:active {
@@ -239,7 +239,7 @@
   }
 
   &:focus-visible {
-    box-shadow: 0 0 0 2px var(--accent-color), 0 0 0 4px var(--white);
+    box-shadow: 0 0 0 2px rgb(var(--accent-fill-rgb)), 0 0 0 4px var(--top-bar-color);
   }
 }
 
@@ -333,7 +333,7 @@
 // Watched share of the recording: conic ring and percentage
 .top-bar .watch-progress {
   align-items: center;
-  background-color: rgba(60, 0, 50, .24);
+  background-color: rgba(var(--accent-chip-rgb), .24);
   border-radius: 999px;
   display: flex;
   font-size: .75rem;
@@ -345,7 +345,7 @@
 }
 
 .top-bar .watch-progress-ring {
-  background: conic-gradient(var(--white) var(--watched, 0deg), rgba(255, 255, 255, .28) 0);
+  background: conic-gradient(var(--accent-contrast-color) var(--watched, 0deg), rgba(var(--accent-contrast-rgb), .28) 0);
   border-radius: 50%;
   height: 1rem;
   mask: radial-gradient(circle, transparent 42%, #000 44%);
